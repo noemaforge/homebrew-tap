@@ -1,25 +1,25 @@
 class Vimanam < Formula
   desc "OpenAPI/Swagger to Markdown documentation generator with grouping, filtering, and detail levels for docs and LLM context"
   homepage "https://github.com/noemaforge/vimanam"
-  version "2.1.0"
+  version "2.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.1.0/vimanam-aarch64-apple-darwin.tar.xz"
-      sha256 "03d5eb32165146b92fc444accb59e7cb501a2c8e70084abebff3ad725b8c784f"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-aarch64-apple-darwin.tar.xz"
+      sha256 "e08e9ec3a68a7b33cd93d1e7c74f840ebcabdf01e93542168d4c03b102a49995"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.1.0/vimanam-x86_64-apple-darwin.tar.xz"
-      sha256 "a1a984222e9296074a2b7ea94ea6dff2f1b32683cc086186eec5d17a6ec1fe60"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-x86_64-apple-darwin.tar.xz"
+      sha256 "7dd9549d41c868a44cddb2f10a0c219deaed44cb8c1b3f029f611cb51d2b3bf7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.1.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4679f07f877cd472b73774c4efcfd0a78636f514019bb1ee5ebad71c475130ae"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b4c00d98406cc6f143d591527ddf1848a7c23a8b09a6457934d7798da340ed37"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.1.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "991a0e222e187099ef4844e4ee4c655bc62a7e1d4254835aecff204df5acf175"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "bad4a17ca86d563e260955ecdb1c3bf494b1f97c823b5359f505858ed94fe2b4"
     end
   end
   license "Apache-2.0"
