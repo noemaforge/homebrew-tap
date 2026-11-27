@@ -1,25 +1,25 @@
 class Vimanam < Formula
-  desc "OpenAPI/Swagger to Markdown documentation generator with grouping, filtering, and detail levels for docs and LLM context"
-  homepage "https://github.com/noemaforge/vimanam"
-  version "2.2.0"
+  desc "Turn OpenAPI, Protocol Buffers, and GraphQL contracts into focused Markdown, agent Skill trees, and breaking-change diffs"
+  homepage "https://noemaforge.github.io/vimanam/"
+  version "2.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-aarch64-apple-darwin.tar.xz"
-      sha256 "e08e9ec3a68a7b33cd93d1e7c74f840ebcabdf01e93542168d4c03b102a49995"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.3.0/vimanam-aarch64-apple-darwin.tar.xz"
+      sha256 "fda8b5d77c0f6f35b37cc543a72c3e9e7dd3f20b540d50fc5f700567126fc8b7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-x86_64-apple-darwin.tar.xz"
-      sha256 "7dd9549d41c868a44cddb2f10a0c219deaed44cb8c1b3f029f611cb51d2b3bf7"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.3.0/vimanam-x86_64-apple-darwin.tar.xz"
+      sha256 "88fff3210b34409ec268918c1fd2dc1955df6956a904558a263c62f3ddd8c8c4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b4c00d98406cc6f143d591527ddf1848a7c23a8b09a6457934d7798da340ed37"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.3.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d4e9c8c14a058fcecdfedd544ef37d4a2ea6b844b298543b59684cbc31f11a03"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.2.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bad4a17ca86d563e260955ecdb1c3bf494b1f97c823b5359f505858ed94fe2b4"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.3.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5f5d6c6561054367258a476a32096740c952907e91b9bd54c39facf57604ab12"
     end
   end
   license "Apache-2.0"
