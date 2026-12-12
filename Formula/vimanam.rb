@@ -1,25 +1,25 @@
 class Vimanam < Formula
   desc "Turn OpenAPI, Protocol Buffers, and GraphQL contracts into focused Markdown, agent Skill trees, and breaking-change diffs"
-  homepage "https://noemaforge.github.io/vimanam/"
-  version "2.5.0"
+  homepage "https://vimanam.dev/"
+  version "2.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.5.0/vimanam-aarch64-apple-darwin.tar.xz"
-      sha256 "6a9b21db2c9706841ef00cedad8e49a27bf46c7988c0ee99b1ff886a856ea0c8"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.6.0/vimanam-aarch64-apple-darwin.tar.xz"
+      sha256 "e4687c5da5add376492f753a62fad71cf662a97feb78231ba743fbd86462a815"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.5.0/vimanam-x86_64-apple-darwin.tar.xz"
-      sha256 "f59dbdbf99ff62c4f4a4338adfe2f2152fe9ae139baa9471e5f7c1e668fb0178"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.6.0/vimanam-x86_64-apple-darwin.tar.xz"
+      sha256 "a82079deab00c36854d809f071090f2101ab4672b6ad9ea8f03c415014c889fc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.5.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "899f1c61c1ad361fbcf9a0bf3fe5b8c8384acd9868538221e859e454f7ecbbb0"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.6.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e66a09148a2229621c55d9454a18af91ebda36add1857aacc475e65252558656"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.5.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8159c6982c0860debd4cc4a697b870a0bdda429d39f3ca0db7c1d845fa2a2a2f"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.6.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b64616426c60ab9ceeaa95d24293c863e60ce31615d64fa4dd2148b318ca3f73"
     end
   end
   license "Apache-2.0"
