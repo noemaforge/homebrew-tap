@@ -1,25 +1,25 @@
 class Vimanam < Formula
   desc "Turn OpenAPI, Protocol Buffers, and GraphQL contracts into focused Markdown, agent Skill trees, and breaking-change diffs"
   homepage "https://vimanam.dev/"
-  version "2.8.0"
+  version "2.9.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.8.0/vimanam-aarch64-apple-darwin.tar.xz"
-      sha256 "c6af6611d34d54d2535bbaee494752c439d1fd12b715f92e645d57100b01deb1"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.9.0/vimanam-aarch64-apple-darwin.tar.xz"
+      sha256 "2ed8658fff9c54fea84ad921f3d6320ecddb8ead97a23b9963021741f53d0023"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.8.0/vimanam-x86_64-apple-darwin.tar.xz"
-      sha256 "97905d8479b374c4b858ffda823cb86de1b5da4bdc57464e9aa9dde64d4f4e8a"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.9.0/vimanam-x86_64-apple-darwin.tar.xz"
+      sha256 "219030f0acd3eb8a36a06954a9ac55f1eaa93129b1e4a30e7bd1e7ac0d2e2d4a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.8.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "57d3f7863160629fe96107b567f445d2fdc05401d6d6af42c39df8d0e2d5330e"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.9.0/vimanam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bc8d0cfd106c57733ae4377928929e0b0708295910160e05c32f2aab67ffa68b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/vimanam/releases/download/v2.8.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9bd97472b38d2df2b0a9c34ee0e8c0a136d6257ebfb5982b6e7a13e7cf250da2"
+      url "https://github.com/noemaforge/vimanam/releases/download/v2.9.0/vimanam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "61b9a3e332e02d2a36e8509e5d967677bb43c6191ba20edc84ff85017373d4b7"
     end
   end
   license "Apache-2.0"
