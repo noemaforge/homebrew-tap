@@ -1,25 +1,25 @@
 class Nasca < Formula
   desc "Verify source citations, generate OpenAPI 3.1 contracts, and gate cross-language API ports"
   homepage "https://vimanam.dev/nasca"
-  version "0.10.0"
+  version "0.11.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/nasca/releases/download/v0.10.0/nasca-aarch64-apple-darwin.tar.xz"
-      sha256 "4908f588c4132e237699fa87b79d97eba78ec7820996a92dd5f04ac40759011f"
+      url "https://github.com/noemaforge/nasca/releases/download/v0.11.0/nasca-aarch64-apple-darwin.tar.xz"
+      sha256 "a9f528da61d51615932870c37e68cc13227927cd34e4e7e36defa345ce18eba8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/nasca/releases/download/v0.10.0/nasca-x86_64-apple-darwin.tar.xz"
-      sha256 "30063c43e0b313587481e51178e9c174365895d3191d52ac9d18981e3a81f6d7"
+      url "https://github.com/noemaforge/nasca/releases/download/v0.11.0/nasca-x86_64-apple-darwin.tar.xz"
+      sha256 "03e5b02db37ee6b2db698fbc169933453eead614694989c33206d38869099534"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noemaforge/nasca/releases/download/v0.10.0/nasca-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e5983429aabc5cd4762db6a290f31a492a786d052b81d30467e46968f3d8146f"
+      url "https://github.com/noemaforge/nasca/releases/download/v0.11.0/nasca-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3205022bb77f9d6bd412f296bcc3dc44a77a9075b361c41edc85f2f11580b1f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noemaforge/nasca/releases/download/v0.10.0/nasca-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9867fab77227d15781de7e0f322965fb9c56dc1c78b493e5e7ea78ab3dca088d"
+      url "https://github.com/noemaforge/nasca/releases/download/v0.11.0/nasca-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8b496ce3ac8a60782a75a488bb46ea06e49634aa5d696ce4d117ba3d40da52e6"
     end
   end
   license "Apache-2.0"
