@@ -1,28 +1,28 @@
 class Rustydocs < Formula
   desc "Find stale documentation sections using Git history"
   homepage "https://github.com/noemaforge/rustydocs"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/noemaforge/rustydocs/releases/download/v0.11.0/rustydocs_0.11.0_darwin_arm64.tar.gz"
-      sha256 "d6a83595812bdc1f0922ce4491a66aa0fdb5fd76c845e9bb31dd70ca34d6ad64"
+      url "https://github.com/noemaforge/rustydocs/releases/download/v0.12.0/rustydocs_0.12.0_darwin_arm64.tar.gz"
+      sha256 "0dde08aee10f93d790646423935c21fd24849d3137849870a11bb501a2e3bc67"
     end
     on_intel do
-      url "https://github.com/noemaforge/rustydocs/releases/download/v0.11.0/rustydocs_0.11.0_darwin_amd64.tar.gz"
-      sha256 "b198a99ae82414280a1c9e1d5a225553aab14816cd856e8fb127a2eec98338b2"
+      url "https://github.com/noemaforge/rustydocs/releases/download/v0.12.0/rustydocs_0.12.0_darwin_amd64.tar.gz"
+      sha256 "f6c87c42f456b182e25974dfd5357dcb9eb6f300b6ea4627f6fa1676ebdceadb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/noemaforge/rustydocs/releases/download/v0.11.0/rustydocs_0.11.0_linux_arm64.tar.gz"
-      sha256 "2bb8e5d32ba5c1c614c043c667e79542072e31eb647fef3ba09cf77bffd467c6"
+      url "https://github.com/noemaforge/rustydocs/releases/download/v0.12.0/rustydocs_0.12.0_linux_arm64.tar.gz"
+      sha256 "6fadfe9b73f32b61839687567c17d19ac0567ba63336c33669ee0562ff0ab25a"
     end
     on_intel do
-      url "https://github.com/noemaforge/rustydocs/releases/download/v0.11.0/rustydocs_0.11.0_linux_amd64.tar.gz"
-      sha256 "633a26cada34b703807018cb4d6fbb491d280f127578d3008f5046da9f4b8272"
+      url "https://github.com/noemaforge/rustydocs/releases/download/v0.12.0/rustydocs_0.12.0_linux_amd64.tar.gz"
+      sha256 "830cb367a4216690a0ebd6f19430135053d5c5d5e67a45b2605c0fd80cd01d96"
     end
   end
 
